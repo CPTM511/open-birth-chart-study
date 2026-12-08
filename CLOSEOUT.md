@@ -10,6 +10,8 @@
 - Access enquiries reviewed by 8 December: the documentation request could not be fulfilled on resource grounds; research routes require an eligible institutional applicant and appropriate authorization; an individual birth-time service is not a cohort research service. No qualifying records or field documentation were supplied. One mainland archive email route failed delivery; no substantive response was verified from the other two mainland routes. These are aggregate procedural findings, not assertions that historical records do not exist.
 - Death, lifespan, future disaster and causal AI effects were not tested as individual or population outcomes. Structural scores are not validated empirical forecasts.
 
+Supplementary public-data checks after R52: the 2025 US CDC natality public-use file contains birth hour and minute but lacks the joint complete birth date and locatable occurrence fields needed by this study, so its aggregate clock-distribution checks do not constitute a four-model replication. A 6 December feasibility review of Open Gauquelin documented historical, selected public figures and timing/source limitations; no new four-model cohort test was conducted. These checks are separate from the R49 estimate.
+
 The owner has paused the research regardless of future unsolicited replies. Prior publications, code, provenance, open questions and reproducibility remain intact. A future restart requires an explicit owner decision, a lawful source and appropriate approvals, and a prespecified analysis; no automatic continuation.
 
 ## 中文结项摘要
@@ -21,6 +23,8 @@ The owner has paused the research regardless of future unsolicited replies. Prio
 - R50–R52：固定外部复验方法已记录，东亚外部合格档案未取得，R52 实际评分新增外部记录为零。
 - 截至 12 月 8 日，机构资料申请因资源限制不能满足，研究申请需要符合资格的机构申请方与授权；个人出生时间服务不受理此类群体研究。未取得合格数据或字段说明。大陆一条档案馆渠道邮件退信，其余两条未核实实质回复。上述仅为程序性汇总，不能推断档案不存在。
 - 本项目未以实际死亡、寿命、未来灾难或 AI 因果影响作为结局验证。命盘结构评分不能作为现实预言。
+
+R52 后的公开资料附加核查：美国 CDC 2025 年出生公共数据具有出生时分，但缺少复验所需同条完整出生日期与可定位的实际发生地，故时刻分布汇总不能替代四体系复验。12 月 6 日 Open Gauquelin 资料可行性核查发现历史名人样本存在选择偏差及时刻来源局限，未开展新的四体系样本评分。两项均不改变 R49 估计。
 
 后续即便收到未主动跟进的回复，也不自动重启。待负责人明确要求后，按照数据权限及研究宪章另行决定。
 
