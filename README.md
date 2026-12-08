@@ -1,5 +1,7 @@
 # Open Birth Chart Study
 
+**Research paused on 8 December 2026.** [Final phase closeout](CLOSEOUT.md).
+
 [简体中文](README.zh.md) · [Research program](docs/RESEARCH_PROGRAM.md) · [Constitution](CONSTITUTION.md) · [Research status](RESEARCH_STATUS.md) · [Reproduction](#reproduce-and-review)
 
 Can the claim of a generational “break” in birth charts be turned into a test another researcher can repeat? We use documented birth records, four versioned calculation methods and prespecified comparisons to test whether modeled gaps concentrate at common ages or in common calendar periods.
@@ -76,7 +78,7 @@ The project records versioned parameters, clock conversion, scope and known gaps
 | **How sensitive is the transfer decision to record conventions?** | A prespecified comparison using the same external records with observed clock precision, documented rounding or location changes. Report which of those changes could cross +5. |
 | **Which traditional claim is actually being tested?** | An attributable passage or original claim with an operational rule that distinguishes a literal missing period from an index-based gap. Validate the implementation against well-sourced examples before testing an alternative model. |
 
-R52 opened access enquiries with the Hong Kong Hospital Authority and the Hangzhou Municipal Archives. Eligibility, historical fields and permission remain pending. R50 provides the fixed reference and the reviewed calculation that an authorized archive can run in place. Outcome validation and empirical AI research are separate tracks under the constitution. [R52 access status and study specification](R52.md) · [R51 reopening criteria](R51.md#reopening-criteria) · [R50 calculation](R50.md) · [Research priorities and acceptance criteria](docs/RESEARCH_PROGRAM.md)
+R52 initiated external access enquiries. As of 8 December 2026, access had not been obtained; the owner has paused all follow-up and research. See the [closeout](CLOSEOUT.md). R50 provides the fixed reference and the reviewed calculation that an authorized archive can run in place. Outcome validation and empirical AI research are separate tracks under the constitution. [R52 access status and study specification](R52.md) · [R51 reopening criteria](R51.md#reopening-criteria) · [R50 calculation](R50.md) · [Research priorities and acceptance criteria](docs/RESEARCH_PROGRAM.md)
 
 ## Reproduce and review
 
