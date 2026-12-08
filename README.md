@@ -6,7 +6,13 @@
 
 Can the claim of a generational “break” in birth charts be turned into a test another researcher can repeat? We use documented birth records, four versioned calculation methods and prespecified comparisons to test whether modeled gaps concentrate at common ages or in common calendar periods.
 
-**Current finding.** In R49, an independent holdout of **21,416 birth records** from four Brazilian and Mexican source frames excluded a common gap of **+5 percentage points** at the 75th-percentile threshold. The estimated common peak was **+2.206 points**, with a primary interval of **+1.215 to +3.469**. Transfer to East Asia and other populations remains unresolved. [R49 evidence](R49.md) · [Latest external source search](R51.md)
+## Findings at a glance
+
+- **Literal missing periods:** R48 checked 6,766 records; the specified Bazi and Ziwei calculation rules continuously covered the adult ages examined. [R48](R48.md)
+- **Shared cohort concentration:** R49 used 21,416 independent holdout records from Brazil and Mexico (1999 and 2009). The P75 common peak was +2.206 percentage points (primary interval +1.215 to +3.469), excluding the prespecified +5-point effect within these four source frames. [R49](R49.md)
+- **Evidence boundaries:** no qualifying East Asian external cohort was obtained. No empirical mortality, lifespan or future-event prediction was tested. These are properties of the specified calculation models, not validated forecasts of human lives. [Final closeout](CLOSEOUT.md)
+
+**For independent review:** [Registered test](rounds/r49/REGISTRATION.zh.md) · [Machine-readable results](rounds/r49/results.json) · [Reproduction instructions](rounds/r49/REPRODUCE.md) · [Data licences](data_expansion/DATA_LICENSES.md).
 
 ## What the study measures
 
